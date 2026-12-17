@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env*
+.DS_Store
+*.wav
+*.mp3
+*.m4a
+.ruff_cache/
